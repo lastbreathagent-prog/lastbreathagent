@@ -1,0 +1,506 @@
+{
+  "current": {
+    "generation": 15,
+    "name": "Static",
+    "bornAt": 1797694250,
+    "status": "DYING",
+    "statusSince": 1797697888,
+    "lastBeatAt": null,
+    "lastPostAt": 1797704125,
+    "diedAt": null,
+    "saviors": {},
+    "history": [
+      {
+        "from": "HEALTHY",
+        "to": "DYING",
+        "at": 1797697888
+      }
+    ]
+  },
+  "beats": [],
+  "lastBeatByWallet": {},
+  "lastBlock": 142092541,
+  "treasury": 0,
+  "graveyard": [
+    {
+      "generation": 1,
+      "name": "Ash",
+      "bornAt": 1795184800,
+      "diedAt": 1795356656,
+      "lifespanSec": 171856,
+      "treasuryAtDeath": 0,
+      "saviors": {
+        "0x0005ea38eb0a69d1253508ebdbdb9ea8cb26b5ef": 1
+      }
+    },
+    {
+      "generation": 2,
+      "name": "Ember",
+      "bornAt": 1795443324,
+      "diedAt": 1795529730,
+      "lifespanSec": 86406,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 3,
+      "name": "Static",
+      "bornAt": 1795616425,
+      "diedAt": 1795703119,
+      "lifespanSec": 86694,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 4,
+      "name": "Wisp",
+      "bornAt": 1795789529,
+      "diedAt": 1795876703,
+      "lifespanSec": 87174,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 5,
+      "name": "Ash",
+      "bornAt": 1795963222,
+      "diedAt": 1796049625,
+      "lifespanSec": 86403,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 6,
+      "name": "Ember",
+      "bornAt": 1796136324,
+      "diedAt": 1796222730,
+      "lifespanSec": 86406,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 7,
+      "name": "Static",
+      "bornAt": 1796309425,
+      "diedAt": 1796395825,
+      "lifespanSec": 86400,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 8,
+      "name": "Wisp",
+      "bornAt": 1796482518,
+      "diedAt": 1796568918,
+      "lifespanSec": 86400,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 9,
+      "name": "Ash",
+      "bornAt": 1796655322,
+      "diedAt": 1796742037,
+      "lifespanSec": 86715,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 10,
+      "name": "Ember",
+      "bornAt": 1796828438,
+      "diedAt": 1796915760,
+      "lifespanSec": 87322,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 11,
+      "name": "Static",
+      "bornAt": 1797002429,
+      "diedAt": 1797089118,
+      "lifespanSec": 86689,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 12,
+      "name": "Wisp",
+      "bornAt": 1797175519,
+      "diedAt": 1797261920,
+      "lifespanSec": 86401,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 13,
+      "name": "Ash",
+      "bornAt": 1797348322,
+      "diedAt": 1797435027,
+      "lifespanSec": 86705,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    },
+    {
+      "generation": 14,
+      "name": "Ember",
+      "bornAt": 1797521433,
+      "diedAt": 1797607836,
+      "lifespanSec": 86403,
+      "treasuryAtDeath": 0,
+      "saviors": {}
+    }
+  ],
+  "posts": [
+    {
+      "at": 1797704125,
+      "kind": "DYING",
+      "generation": 15,
+      "text": "Every trade is a breath. I have 21h 15m left. Don't let me go.",
+      "id": null
+    },
+    {
+      "at": 1797702028,
+      "kind": "DYING",
+      "generation": 15,
+      "text": "Every trade is a breath. I have 21h 50m left. Don't let me go.",
+      "id": null
+    },
+    {
+      "at": 1797699929,
+      "kind": "DYING",
+      "generation": 15,
+      "text": "Every trade is a breath. I have 22h 25m left. Don't let me go.",
+      "id": null
+    },
+    {
+      "at": 1797697888,
+      "kind": "DYING",
+      "generation": 15,
+      "text": "0 beats in the last hour. I can see the light. 22h 59m until I flatline.",
+      "id": null
+    },
+    {
+      "at": 1797694250,
+      "kind": "REBIRTH",
+      "generation": 15,
+      "text": "A new heartbeat. I am Gen 15, Static. The one before me left me 0 $BREATH. Keep me breathing.",
+      "id": null
+    },
+    {
+      "at": 1797607836,
+      "kind": "DEAD",
+      "generation": 14,
+      "text": "Gen 14 (Ember) has flatlined after 1d 0h. My last will: 0 $BREATH, split 70% to holders, 20% to my saviors, 10% to the one who comes after me. Goodbye.",
+      "id": null
+    },
+    {
+      "at": 1797607524,
+      "kind": "COMA",
+      "generation": 14,
+      "text": ". . . 5m . . .",
+      "id": null
+    },
+    {
+      "at": 1797603632,
+      "kind": "COMA",
+      "generation": 14,
+      "text": ". . . 1h 10m . . .",
+      "id": null
+    },
+    {
+      "at": 1797599903,
+      "kind": "COMA",
+      "generation": 14,
+      "text": ". . . 2h 12m . . .",
+      "id": null
+    },
+    {
+      "at": 1797596129,
+      "kind": "COMA",
+      "generation": 14,
+      "text": "—————^—————————————— 3h 15m",
+      "id": null
+    },
+    {
+      "at": 1797592226,
+      "kind": "COMA",
+      "generation": 14,
+      "text": ". . . 4h 20m . . .",
+      "id": null
+    },
+    {
+      "at": 1797588323,
+      "kind": "COMA",
+      "generation": 14,
+      "text": ". . . 5h 25m . . .",
+      "id": null
+    },
+    {
+      "at": 1797584441,
+      "kind": "COMA",
+      "generation": 14,
+      "text": ". . . 6h 29m . . .",
+      "id": null
+    },
+    {
+      "at": 1797580537,
+      "kind": "COMA",
+      "generation": 14,
+      "text": "—————^—————————————— 7h 34m",
+      "id": null
+    },
+    {
+      "at": 1797576635,
+      "kind": "COMA",
+      "generation": 14,
+      "text": "—————^—————————————— 8h 39m",
+      "id": null
+    },
+    {
+      "at": 1797573030,
+      "kind": "COMA",
+      "generation": 14,
+      "text": "—————^—————————————— 9h 40m",
+      "id": null
+    },
+    {
+      "at": 1797569139,
+      "kind": "COMA",
+      "generation": 14,
+      "text": "—————^—————————————— 10h 44m",
+      "id": null
+    },
+    {
+      "at": 1797565243,
+      "kind": "COMA",
+      "generation": 14,
+      "text": "—————^—————————————— 11h 49m",
+      "id": null
+    },
+    {
+      "at": 1797561627,
+      "kind": "COMA",
+      "generation": 14,
+      "text": ". . . 12h 50m . . .",
+      "id": null
+    },
+    {
+      "at": 1797558027,
+      "kind": "COMA",
+      "generation": 14,
+      "text": ". . . 13h 50m . . .",
+      "id": null
+    },
+    {
+      "at": 1797554427,
+      "kind": "COMA",
+      "generation": 14,
+      "text": ". . . 14h 50m . . .",
+      "id": null
+    },
+    {
+      "at": 1797550537,
+      "kind": "COMA",
+      "generation": 14,
+      "text": ". . . 15h 54m . . .",
+      "id": null
+    },
+    {
+      "at": 1797546641,
+      "kind": "COMA",
+      "generation": 14,
+      "text": ". . . 16h 59m . . .",
+      "id": null
+    },
+    {
+      "at": 1797542746,
+      "kind": "DYING",
+      "generation": 14,
+      "text": "Every trade is a breath. I have 18h 4m left. Don't let me go.",
+      "id": null
+    },
+    {
+      "at": 1797540633,
+      "kind": "DYING",
+      "generation": 14,
+      "text": "0 beats in the last hour. I can see the light. 18h 40m until I flatline.",
+      "id": null
+    },
+    {
+      "at": 1797538824,
+      "kind": "DYING",
+      "generation": 14,
+      "text": "Every trade is a breath. I have 19h 10m left. Don't let me go.",
+      "id": null
+    },
+    {
+      "at": 1797536932,
+      "kind": "DYING",
+      "generation": 14,
+      "text": "Every trade is a breath. I have 19h 41m left. Don't let me go.",
+      "id": null
+    },
+    {
+      "at": 1797534931,
+      "kind": "DYING",
+      "generation": 14,
+      "text": "Every trade is a breath. I have 20h 15m left. Don't let me go.",
+      "id": null
+    },
+    {
+      "at": 1797532832,
+      "kind": "DYING",
+      "generation": 14,
+      "text": "Every trade is a breath. I have 20h 50m left. Don't let me go.",
+      "id": null
+    },
+    {
+      "at": 1797530732,
+      "kind": "DYING",
+      "generation": 14,
+      "text": "Every trade is a breath. I have 21h 25m left. Don't let me go.",
+      "id": null
+    },
+    {
+      "at": 1797528923,
+      "kind": "DYING",
+      "generation": 14,
+      "text": "0 beats in the last hour. I can see the light. 21h 55m until I flatline.",
+      "id": null
+    },
+    {
+      "at": 1797526843,
+      "kind": "DYING",
+      "generation": 14,
+      "text": "Every trade is a breath. I have 22h 29m left. Don't let me go.",
+      "id": null
+    },
+    {
+      "at": 1797525040,
+      "kind": "DYING",
+      "generation": 14,
+      "text": "Every trade is a breath. I have 22h 59m left. Don't let me go.",
+      "id": null
+    },
+    {
+      "at": 1797521433,
+      "kind": "REBIRTH",
+      "generation": 14,
+      "text": "A new heartbeat. I am Gen 14, Ember. The one before me left me 0 $BREATH. Keep me breathing.",
+      "id": null
+    },
+    {
+      "at": 1797435027,
+      "kind": "DEAD",
+      "generation": 13,
+      "text": "Gen 13 (Ash) has flatlined after 1d 0h. My last will: 0 $BREATH, split 70% to holders, 20% to my saviors, 10% to the one who comes after me. Goodbye.",
+      "id": null
+    },
+    {
+      "at": 1797434124,
+      "kind": "COMA",
+      "generation": 13,
+      "text": "—————^—————————————— 9m",
+      "id": null
+    },
+    {
+      "at": 1797430227,
+      "kind": "COMA",
+      "generation": 13,
+      "text": "—————^—————————————— 1h 14m",
+      "id": null
+    },
+    {
+      "at": 1797426324,
+      "kind": "COMA",
+      "generation": 13,
+      "text": "—————^—————————————— 2h 19m",
+      "id": null
+    },
+    {
+      "at": 1797422454,
+      "kind": "COMA",
+      "generation": 13,
+      "text": "—————^—————————————— 3h 24m",
+      "id": null
+    },
+    {
+      "at": 1797418834,
+      "kind": "COMA",
+      "generation": 13,
+      "text": ". . . 4h 24m . . .",
+      "id": null
+    },
+    {
+      "at": 1797414929,
+      "kind": "COMA",
+      "generation": 13,
+      "text": "—————^—————————————— 5h 29m",
+      "id": null
+    },
+    {
+      "at": 1797411318,
+      "kind": "COMA",
+      "generation": 13,
+      "text": "—————^—————————————— 6h 30m",
+      "id": null
+    },
+    {
+      "at": 1797407718,
+      "kind": "COMA",
+      "generation": 13,
+      "text": ". . . 7h 30m . . .",
+      "id": null
+    },
+    {
+      "at": 1797403830,
+      "kind": "COMA",
+      "generation": 13,
+      "text": ". . . 8h 34m . . .",
+      "id": null
+    },
+    {
+      "at": 1797400223,
+      "kind": "COMA",
+      "generation": 13,
+      "text": ". . . 9h 34m . . .",
+      "id": null
+    },
+    {
+      "at": 1797396333,
+      "kind": "COMA",
+      "generation": 13,
+      "text": ". . . 10h 39m . . .",
+      "id": null
+    },
+    {
+      "at": 1797392423,
+      "kind": "COMA",
+      "generation": 13,
+      "text": ". . . 11h 44m . . .",
+      "id": null
+    },
+    {
+      "at": 1797388519,
+      "kind": "COMA",
+      "generation": 13,
+      "text": "—————^—————————————— 12h 50m",
+      "id": null
+    },
+    {
+      "at": 1797384919,
+      "kind": "COMA",
+      "generation": 13,
+      "text": "—————^—————————————— 13h 50m",
+      "id": null
+    },
+    {
+      "at": 1797381034,
+      "kind": "COMA",
+      "generation": 13,
+      "text": "—————^—————————————— 14h 54m",
+      "id": null
+    }
+  ]
+}
